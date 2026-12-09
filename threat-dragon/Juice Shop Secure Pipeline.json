@@ -46,7 +46,41 @@
                 "5a367180-caad-4b04-959f-3e2ecf1ce93c"
               ],
               "containedElements": [
+                "eed86733-2eca-420d-bfba-09182325787e",
                 "6293e93d-d932-4734-b34b-762f6994e585",
+                "2b1bc18c-cb7c-4232-8eeb-5476a076f28e"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 1180,
+              "y": 345
+            },
+            "size": {
+              "width": 270,
+              "height": 210
+            },
+            "attrs": {
+              "label": {
+                "text": "Database/ Data Store Boundary"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "eed86733-2eca-420d-bfba-09182325787e",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Database/ Data Store Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "96a14f42-2e8e-42f2-b65a-6c8e5fc649ce",
+                "15b60edf-5c66-47f3-8144-4a8db474851d"
+              ],
+              "containedElements": [
                 "2b1bc18c-cb7c-4232-8eeb-5476a076f28e"
               ]
             }
@@ -177,7 +211,7 @@
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 3,
-                  "score": "6"
+                  "score": ""
                 }
               ],
               "threatFrequency": {
@@ -315,7 +349,7 @@
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 2,
-                  "score": "6"
+                  "score": ""
                 }
               ],
               "threatFrequency": {
@@ -457,7 +491,7 @@
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 1,
-                  "score": "9"
+                  "score": ""
                 },
                 {
                   "id": "368a4ff2-bd87-49bd-8a6e-bb3fe512b69d",
@@ -470,7 +504,7 @@
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 6,
-                  "score": "4"
+                  "score": ""
                 }
               ],
               "threatFrequency": {
@@ -618,7 +652,7 @@
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 5,
-                  "score": "9"
+                  "score": ""
                 }
               ],
               "threatFrequency": {
@@ -627,13 +661,6 @@
                 "informationDisclosure": 4,
                 "denialOfService": 0
               }
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -725,7 +752,7 @@
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 4,
-                  "score": "3"
+                  "score": ""
                 }
               ],
               "trustBoundaryIds": [
@@ -845,7 +872,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "eed86733-2eca-420d-bfba-09182325787e"
+              ]
             },
             "labels": [
               "Read/write operations"
@@ -897,7 +926,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "eed86733-2eca-420d-bfba-09182325787e"
+              ]
             },
             "labels": [
               "Retrieved data"
