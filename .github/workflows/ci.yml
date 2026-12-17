@@ -20,7 +20,7 @@ jobs:
           context: . 
           push: false 
           tags: juice-shop-image:latest
-    sast-scan:
+  sast-scan:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
